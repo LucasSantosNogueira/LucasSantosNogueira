@@ -1,18 +1,19 @@
 # Hi, I'm Lucas Santos Nogueira 👋
 
-**Chemical Engineering | Data Analytics | Process Optimization**
+**Chemical Engineering Undergraduate @ UFRJ | Process Simulation & CCS | Python, Data Analytics & Automation**
 
-Chemical Engineering student at UFRJ specializing in the intersection of chemical processes, data science, and programming. I build computational tools to simulate, analyze, and optimize industrial systems.
+I'm a Chemical Engineering student at the Federal University of Rio de Janeiro (UFRJ), working on process simulation, carbon capture and storage (CCS), industrial control/automation, and data-driven workflows.
 
 ### 🔬 Core Focus
-*   **Process Engineering:** Simulation (Aspen Plus/HYSYS), Control Systems, and Carbon Capture (CCS)
-*   **Data Analytics:** Data-driven decision making applied to industrial bottlenecks
-*   **Automation:** Scripting and digital twins for process optimization
+- **Process Simulation & Energy Transition:** Modeling chemical processes, optimization, and Carbon Capture and Storage (CCS) workflows (Aspen HYSYS / Aspen Plus).
+- **Industrial Automation & Control:** Process control loops, safety interlocks/SIS, sequential batch logic (ISA-88), and hardware prototyping.
+- **Data Analytics & Workflow Automation:** Python scripting, data analysis, dashboards, and local automation tools (Node.js).
 
 ### 💻 Tech Stack
-*   **Languages:** Python, SQL, C++
-*   **Data & BI:** Power BI, Pandas, Advanced Excel
-*   **Engineering & Version Control:** Git, GitHub, Automation Scripts
+- **Languages:** Python, JavaScript (Node.js), C++, SQL
+- **Process & Data Tools:** Aspen HYSYS, Aspen Plus, Power BI, Pandas, NumPy, SciPy, Google Sheets & Excel
+- **Engineering & Tooling:** Git, GitHub, APIs, Process Control & Safety
 
-📫 **Connect with me:** 
-[LinkedIn](https://www.linkedin.com/in/lucas-santos-nogueira-8404a0379/)
+### 📫 Connect
+- **LinkedIn:** [Lucas Santos Nogueira](https://www.linkedin.com/in/lucas-santos-nogueira-8404a0379)
+- **Email:** lucassantosnogueira8@gmail.com
